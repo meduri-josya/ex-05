@@ -59,9 +59,15 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+<img width="1022" height="561" alt="Screenshot 2026-12-08 104153" src="https://github.com/user-attachments/assets/f75280ed-590f-47a8-a5c3-1e5bd561c772" />
+<img width="1026" height="567" alt="Screenshot 2026-12-08 104207" src="https://github.com/user-attachments/assets/d8cf35d4-7367-464d-9909-b615207557c5" />
+<img width="1037" height="571" alt="Screenshot 2026-12-08 104236" src="https://github.com/user-attachments/assets/8a4404fc-0c47-4a0e-90a8-24fefb19a12b" />
+<img width="640" height="588" alt="Screenshot 2026-12-08 104257" src="https://github.com/user-attachments/assets/3bf217b5-ec42-4d4d-bab8-8c73785c5697" />
+<img width="1032" height="587" alt="Screenshot 2026-12-08 104321" src="https://github.com/user-attachments/assets/91e4e6df-d736-4b91-900b-ccad08498ca3" />
 
-### Name: 
-### Register Number:
+
+### Name: Meduri Josya Sree
+### Register Number: 26009620
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
